@@ -41,3 +41,5 @@ Connect the motor driver to the Teensy with the following connections:
 
 ## Connect the regulators
 Connect the Vin and Ground of the regulator to the terminal strips
+
+## Boot up the RPi!
