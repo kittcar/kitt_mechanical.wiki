@@ -40,3 +40,4 @@ Connect the motor driver to the Teensy with the following connections:
 <insert pic and more detail on pins here>
 
 ## Connect the regulators
+Connect the Vin and Ground of the regulator to the terminal strips
